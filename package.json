@@ -1,0 +1,25 @@
+{
+  "name": "saucedemo-playwright-assessment-js",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Playwright assessment for SauceDemo in modern JavaScript (ESM).",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "codegen": "playwright codegen https://www.saucedemo.com/",
+    "cart": "playwright test --grep @cart",
+    "checkout": "playwright test --grep @checkout",
+    "inventory": "playwright test --grep @inventory",
+    "login": "playwright test --grep @login",
+    "menu": "playwright test --grep @menu"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.54.0"
+  }
+}
